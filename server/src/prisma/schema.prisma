@@ -1,0 +1,93 @@
+// server/src/prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Member {
+  id          String   @id @default(uuid())
+  phone       String   @unique
+  name        String
+  createdAt   DateTime @default(now())
+
+  memberships CircleMembership[]
+  disputes    Dispute[]
+}
+
+model Circle {
+  id                 String   @id @default(uuid())
+  name               String
+  contributionAmount Float
+  frequency          String   // "weekly" | "biweekly" | "monthly"
+  startDate          DateTime
+  inviteCode         String   @unique
+  createdAt          DateTime @default(now())
+
+  memberships          CircleMembership[]
+  contributionSchedules ContributionSchedule[]
+  ledgerEntries        LedgerEntry[]
+  disputes             Dispute[]
+}
+
+model CircleMembership {
+  id             String   @id @default(uuid())
+  circleId       String
+  memberId       String
+  payoutPosition Int      // rotation order; assigned at circle creation
+  joinedAt       DateTime @default(now())
+
+  circle  Circle  @relation(fields: [circleId], references: [id], onDelete: Cascade)
+  member  Member  @relation(fields: [memberId], references: [id], onDelete: Cascade)
+
+  @@unique([circleId, memberId])
+  @@unique([circleId, payoutPosition])
+}
+
+model ContributionSchedule {
+  id        String   @id @default(uuid())
+  circleId  String
+  dueDate   DateTime // normalized to UTC midnight
+  cycleIndex Int     // 0-based cycle number
+
+  circle  Circle  @relation(fields: [circleId], references: [id], onDelete: Cascade)
+
+  @@unique([circleId, cycleIndex])
+}
+
+model LedgerEntry {
+  id           String   @id @default(uuid())
+  circleId     String
+  memberId     String
+  amount       Float
+  dueDate      DateTime // UTC midnight
+  paidDate     DateTime // UTC midnight of the date the member marked it paid
+  previousHash String
+  hash         String   @unique
+  createdAt    DateTime @default(now())
+  isTampered   Boolean  @default(false) // set by dev-only tamper endpoint; for demo use only
+
+  circle  Circle  @relation(fields: [circleId], references: [id], onDelete: Cascade)
+
+  @@index([circleId])
+  @@index([memberId])
+}
+
+model Dispute {
+  id           String   @id @default(uuid())
+  circleId     String
+  memberId     String   // member raising the dispute
+  ledgerEntryId String  // the entry being disputed
+  reason       String
+  resolvedAt   DateTime?
+  createdAt    DateTime @default(now())
+
+  circle  Circle  @relation(fields: [circleId], references: [id], onDelete: Cascade)
+  member  Member  @relation(fields: [memberId], references: [id], onDelete: Cascade)
+
+  @@index([circleId])
+}

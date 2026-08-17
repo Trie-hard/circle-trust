@@ -1,0 +1,115 @@
+{
+  "app": {
+    "name": "CircleTrust",
+    "tagline": "Your savings circle, digitized"
+  },
+  "nav": {
+    "home": "Home",
+    "circles": "Circles",
+    "score": "Score",
+    "profile": "Profile"
+  },
+  "home": {
+    "welcome": "Welcome back",
+    "yourCircles": "Your Circles",
+    "noCircles": "You haven't joined any circles yet.",
+    "createCircle": "Create a Circle",
+    "joinCircle": "Join a Circle"
+  },
+  "circle": {
+    "create": "Create Circle",
+    "name": "Circle Name",
+    "namePlaceholder": "e.g. Nairobi Chama",
+    "amount": "Contribution Amount ($)",
+    "frequency": "Frequency",
+    "weekly": "Weekly",
+    "biweekly": "Every 2 Weeks",
+    "monthly": "Monthly",
+    "startDate": "Start Date",
+    "inviteCode": "Invite Code",
+    "members": "Members",
+    "payoutOrder": "Payout Order",
+    "nextPayout": "Next Payout",
+    "creating": "Creating...",
+    "created": "Circle created!",
+    "join": "Join Circle",
+    "joining": "Joining...",
+    "joined": "Joined!",
+    "enterCode": "Enter invite code"
+  },
+  "contribution": {
+    "markPaid": "Mark as Paid",
+    "marking": "Marking...",
+    "paid": "Paid",
+    "due": "Due",
+    "overdue": "Overdue",
+    "upcoming": "Upcoming",
+    "dueOn": "Due on",
+    "paidOn": "Paid on",
+    "amount": "Amount"
+  },
+  "ledger": {
+    "title": "Ledger Verification",
+    "verifying": "Verifying chain...",
+    "verified": "✅ Verified — no tampering detected",
+    "tampered": "⚠️ Chain broken at entry #{{index}}",
+    "entries": "entries verified",
+    "details": "Details",
+    "reason": "Reason",
+    "simulateTamper": "Simulate Tampering (Demo)",
+    "tampering": "Tampering...",
+    "tamperWarning": "⚠️ This will mutate a ledger entry to demonstrate tamper detection. For demo use only."
+  },
+  "score": {
+    "title": "Reliability Score",
+    "yourScore": "Your Score",
+    "outOf": "out of 100",
+    "onTimeRate": "On-Time Rate",
+    "longestStreak": "Longest Streak",
+    "tenure": "Tenure",
+    "months": "months",
+    "contributions": "contributions",
+    "consecutive": "consecutive",
+    "onTimeWeight": "70% of score",
+    "streakWeight": "20% of score",
+    "tenureWeight": "10% of score",
+    "explanation": "How your score works",
+    "explanationText": "Your reliability score is calculated from your real contribution history across all circles. Higher scores help you access formal credit from partner microfinance institutions.",
+    "exportQR": "Export Score Card (QR)",
+    "shareScore": "Share Score",
+    "noHistory": "No contribution history yet. Join a circle to start building your score."
+  },
+  "dispute": {
+    "flag": "Flag as Disputed",
+    "reason": "Reason for dispute",
+    "reasonPlaceholder": "Describe the issue...",
+    "submit": "Submit Dispute",
+    "submitting": "Submitting...",
+    "submitted": "Dispute submitted",
+    "active": "Dispute",
+    "resolved": "Resolved"
+  },
+  "auth": {
+    "phone": "Phone Number",
+    "phonePlaceholder": "+254700000000",
+    "name": "Full Name",
+    "namePlaceholder": "Your name",
+    "register": "Get Started",
+    "registering": "Registering...",
+    "welcome": "Join CircleTrust",
+    "subtitle": "Record your savings circle contributions, build a portable reliability score, and unlock formal credit."
+  },
+  "lenders": {
+    "title": "Lender Matching",
+    "subtitle": "Based on your score, here are microfinance partners you may qualify for.",
+    "demoNotice": "This is a demo/concept feature. These are fictional lenders for illustration only.",
+    "qualified": "Qualifies",
+    "notYet": "Score too low",
+    "minScore": "Min. score"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "notFound": "Not found.",
+    "unauthorized": "You don't have permission to do this."
+  }
+}

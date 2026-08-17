@@ -1,0 +1,15 @@
+{
+  "name": "circletrust",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CircleTrust — Digitizing informal savings circles with tamper-evident ledgers and portable reliability scores",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client && npm run build --prefix server",
+    "seed": "npm run seed --prefix server",
+    "test": "npm run test --prefix server && npm run test --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

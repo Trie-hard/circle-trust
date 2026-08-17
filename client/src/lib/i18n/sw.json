@@ -1,0 +1,115 @@
+{
+  "app": {
+    "name": "CircleTrust",
+    "tagline": "Kikundi chako cha akiba, kidijitali"
+  },
+  "nav": {
+    "home": "Nyumbani",
+    "circles": "Vikundi",
+    "score": "Alama",
+    "profile": "Wasifu"
+  },
+  "home": {
+    "welcome": "Karibu tena",
+    "yourCircles": "Vikundi Vyako",
+    "noCircles": "Bado hujajiunga na kikundi chochote.",
+    "createCircle": "Unda Kikundi",
+    "joinCircle": "Jiunge na Kikundi"
+  },
+  "circle": {
+    "create": "Unda Kikundi",
+    "name": "Jina la Kikundi",
+    "namePlaceholder": "mf. Chama cha Nairobi",
+    "amount": "Kiasi cha Mchango ($)",
+    "frequency": "Mzunguko",
+    "weekly": "Kila Wiki",
+    "biweekly": "Kila Wiki 2",
+    "monthly": "Kila Mwezi",
+    "startDate": "Tarehe ya Kuanza",
+    "inviteCode": "Nambari ya Mwaliko",
+    "members": "Wanachama",
+    "payoutOrder": "Mpangilio wa Malipo",
+    "nextPayout": "Malipo Ijayo",
+    "creating": "Inaunda...",
+    "created": "Kikundi kimeundwa!",
+    "join": "Jiunge",
+    "joining": "Inajiunga...",
+    "joined": "Umejiunga!",
+    "enterCode": "Ingiza nambari ya mwaliko"
+  },
+  "contribution": {
+    "markPaid": "Thibitisha Malipo",
+    "marking": "Inathibitisha...",
+    "paid": "Imelipwa",
+    "due": "Inastahili",
+    "overdue": "Imechelewa",
+    "upcoming": "Inayokuja",
+    "dueOn": "Inastahili tarehe",
+    "paidOn": "Imelipwa tarehe",
+    "amount": "Kiasi"
+  },
+  "ledger": {
+    "title": "Uthibitisho wa Daftari",
+    "verifying": "Inathibitisha mnyororo...",
+    "verified": "✅ Imethibitishwa — hakuna udanganyifu",
+    "tampered": "⚠️ Mnyororo umevunjika katika rekodi #{{index}}",
+    "entries": "rekodi zimethibitishwa",
+    "details": "Maelezo",
+    "reason": "Sababu",
+    "simulateTamper": "Simula Udanganyifu (Demo)",
+    "tampering": "Inabadilisha...",
+    "tamperWarning": "⚠️ Hii itabadilisha rekodi kuonyesha jinsi udanganyifu unavyogunduliwa. Kwa maonyesho tu."
+  },
+  "score": {
+    "title": "Alama ya Uaminifu",
+    "yourScore": "Alama Yako",
+    "outOf": "kati ya 100",
+    "onTimeRate": "Kiwango cha Wakati",
+    "longestStreak": "Mfululizo Mrefu",
+    "tenure": "Muda wa Uanachama",
+    "months": "miezi",
+    "contributions": "michango",
+    "consecutive": "mfululizo",
+    "onTimeWeight": "70% ya alama",
+    "streakWeight": "20% ya alama",
+    "tenureWeight": "10% ya alama",
+    "explanation": "Jinsi alama yako inavyofanya kazi",
+    "explanationText": "Alama yako ya uaminifu inakokotolewa kutoka kwa historia yako halisi ya michango katika vikundi vyote.",
+    "exportQR": "Hamisha Kadi ya Alama (QR)",
+    "shareScore": "Shiriki Alama",
+    "noHistory": "Bado huna historia ya michango. Jiunge na kikundi kuanza kujenga alama yako."
+  },
+  "dispute": {
+    "flag": "Pinga Rekodi Hii",
+    "reason": "Sababu ya pingamizi",
+    "reasonPlaceholder": "Elezea tatizo...",
+    "submit": "Wasilisha Pingamizi",
+    "submitting": "Inawasilisha...",
+    "submitted": "Pingamizi limewasilishwa",
+    "active": "Pingamizi",
+    "resolved": "Limetatuliwa"
+  },
+  "auth": {
+    "phone": "Nambari ya Simu",
+    "phonePlaceholder": "+254700000000",
+    "name": "Jina Kamili",
+    "namePlaceholder": "Jina lako",
+    "register": "Anza",
+    "registering": "Inasajili...",
+    "welcome": "Karibu CircleTrust",
+    "subtitle": "Rekodi michango yako ya kikundi cha akiba, jenga alama ya uaminifu inayobebeka."
+  },
+  "lenders": {
+    "title": "Uoanishaji wa Wakopeshaji",
+    "subtitle": "Kulingana na alama yako, hawa ni washirika wa fedogo unaoastahili.",
+    "demoNotice": "Hii ni kipengele cha maonyesho. Wakopeshaji hawa ni wa kufikirika tu.",
+    "qualified": "Anastahili",
+    "notYet": "Alama ndogo",
+    "minScore": "Alama ya chini"
+  },
+  "errors": {
+    "generic": "Kuna hitilafu. Tafadhali jaribu tena.",
+    "notFound": "Haikupatikana.",
+    "unauthorized": "Huna ruhusa ya kufanya hili."
+  }
+}

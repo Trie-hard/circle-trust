@@ -1,0 +1,53 @@
+{
+  "name": "circletrust-server",
+  "version": "1.0.0",
+  "description": "CircleTrust backend — Express + TypeScript + Prisma",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "seed": "tsx src/scripts/seedDemo.ts",
+    "test": "jest --passWithNoTests",
+    "db:migrate": "prisma migrate dev",
+    "db:generate": "prisma generate",
+    "db:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.15.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "nanoid": "^3.3.7",
+    "node-cron": "^3.0.3",
+    "twilio": "^5.2.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.9",
+    "@types/node-cron": "^3.0.11",
+    "jest": "^29.7.0",
+    "prisma": "^5.15.0",
+    "ts-jest": "^29.1.5",
+    "tsx": "^4.15.7",
+    "typescript": "^5.5.3"
+  },
+  "prisma": {
+    "schema": "src/prisma/schema.prisma"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "roots": [
+      "<rootDir>/src"
+    ]
+  },
+  "allowScripts": {
+    "@prisma/client@5.22.0": true,
+    "@prisma/engines@5.22.0": true,
+    "esbuild@0.28.2": true,
+    "prisma@5.22.0": true
+  }
+}
