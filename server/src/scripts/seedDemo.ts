@@ -13,7 +13,7 @@ import { appendEntry, toUtcMidnight, GENESIS_HASH } from '../services/ledgerServ
 
 const prisma = new PrismaClient();
 
-async function seed() {
+export async function seed() {
   console.log('🌱 Seeding demo data...');
 
   // Clean up existing demo data
@@ -150,11 +150,13 @@ async function seed() {
   console.log(`   Kofi: ${kofi.phone}`);
 }
 
-seed()
-  .catch((e) => {
-    console.error(e);
-    process.exit(1);
-  })
-  .finally(async () => {
-    await prisma.$disconnect();
-  });
+if (process.argv[1] && process.argv[1].includes('seedDemo')) {
+  seed()
+    .catch((e) => {
+      console.error(e);
+      process.exit(1);
+    })
+    .finally(async () => {
+      await prisma.$disconnect();
+    });
+}
